@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>You Taught Me to Lie · The House Above the Clouds</title>
+<meta name="theme-color" content="#121c23">
+<meta name="description" content="Follow a lost traveler through seven impossible worlds. Find your sister before the house learns who you trust.">
+<link rel="icon" href="seal.svg">
+<link rel="preload" as="image" href="world0.webp">
+<link rel="stylesheet" href="world.css">
+<script defer src="rules.js"></script>
+<script defer src="levels.js"></script>
+<script defer src="ui.js"></script>
+<script defer src="stage.js"></script>
+<script defer src="journey.js"></script>
+</head>
+<body>
+<main id="world" data-mode="home">
+ <div id="haze"></div>
+ <div id="viewport">
+  <div id="scene">
+   <img id="land" src="world0.webp" alt="" draggable="false">
+   <svg viewBox="0 0 1672 941" id="paths" aria-hidden="true"><g id="spells"></g><g id="chart"></g><g id="guide"></g></svg>
+   <div id="spectre"></div><div id="actor"></div>
+   <div id="pins"></div>
+  </div>
+ </div>
+ <canvas id="dust" aria-hidden="true"></canvas><div id="shade"></div>
+ <section id="lobby">
+  <div class="mark"><i></i><img src="seal.svg" alt=""><i></i></div>
+  <h1>You Taught<br>Me to <em>Lie</em></h1>
+  <div class="tagline">Your sister is missing. The house is lying.</div>
+  <div id="mainActions">
+   <button class="primary" id="start"><span data-glyph="play"></span><span id="startText">Begin journey</span></button>
+   <button class="plain" id="how"><span data-glyph="question"></span>How to play</button>
+  </div>
+ </section>
+ <div id="homebar"><button class="plain" id="records"><span data-glyph="records"></span>Run history</button><span id="headphones"><span data-glyph="headphones"></span>Headphones recommended</span></div>
+ <section id="game" hidden>
+  <header><div class="eyebrow" id="chapter"></div><h2 id="place"></h2><div id="goal" aria-live="polite"></div></header>
+  <div id="deck">
+   <div id="talk" aria-live="polite"><span id="who"></span><span id="line"></span></div>
+   <div class="tools"><div id="sources"></div><div id="job"></div><div id="items"></div></div>
+  </div>
+  <div id="locator"></div>
+  <div id="tip"></div>
+ </section>
+ <nav id="utils">
+  <button id="book" class="round ingame" title="Journal (J)" aria-label="Journal"><span data-glyph="journal"></span></button>
+  <button id="hint" class="round ingame" title="Hint (H)" aria-label="Hint"><span data-glyph="hint"></span></button>
+  <button id="zoom" class="round ingame" title="Zoom (Z)" aria-label="Zoom"><span data-glyph="zoom"></span></button>
+  <button id="audio" class="round" title="Mute sound" aria-label="Mute sound"></button>
+  <button id="full" class="round" title="Full screen" aria-label="Full screen"><span data-glyph="full"></span></button>
+  <button id="pause" class="round ingame" title="Pause (Esc)" aria-label="Pause"><span data-glyph="pause"></span></button>
+ </nav>
+ <div id="ending" hidden></div>
+ <div id="veil" aria-live="polite"></div>
+ <dialog id="modal" aria-labelledby="heading"><section id="paper"></section></dialog>
+</main>
+</body></html>

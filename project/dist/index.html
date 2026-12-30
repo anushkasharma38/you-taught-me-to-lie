@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#09171a">
+<title>You Taught Me to Lie · The House That Listens</title>
+<meta name="description" content="Knock on a painting. Walk on the ceiling. Find your sister in a mansion that remembers the lies you believe. A first-person puzzle mystery.">
+<link rel="icon" href="seal.svg">
+<link rel="preload" as="image" href="manor.webp">
+<link rel="stylesheet" href="mansion.css">
+<script defer src="lens.js"></script>
+<script defer src="architecture.js"></script>
+<script defer src="antics.js"></script>
+<script defer src="house.js"></script>
+</head>
+<body>
+<canvas id="scene" aria-label="First person view of the house"></canvas>
+<div id="shade"></div>
+<main id="home">
+ <div id="cover"></div><div id="dust"></div>
+ <div id="edition"><span>✦</span> Unhinged edition</div><div id="title">
+  <div class="tag"><span></span>The House That Listens<span></span></div>
+  <h1>You Taught<br>Me <em>to Lie</em></h1>
+  <p id="premise">Your sister vanished in this house.<br>Tonight, something knocked back.</p>
+  <div class="actions"><button id="play" class="primary">Enter the house</button><button id="new" hidden>New game</button></div>
+  <div id="savetag"></div>
+ </div>
+ <footer><button id="mix">Meme mix</button><i></i><button id="help">How to play</button><i></i><button id="versions">Earlier games</button></footer>
+</main>
+<nav id="top"><button id="trophy" title="Achievements" aria-label="Achievements"></button>
+ <button id="map" title="Map (M)" aria-label="Map" hidden></button>
+ <button id="hint" title="Hint (H)" aria-label="Hint" hidden></button>
+ <button id="audio" title="Mute (V)" aria-label="Mute"></button>
+ <button id="full" title="Fullscreen" aria-label="Fullscreen"></button>
+ <button id="pause" title="Pause (Esc)" aria-label="Pause" hidden></button>
+</nav>
+<section id="hud" hidden>
+ <div id="goal"><div class="tag" id="chapter"></div><div id="task"></div></div>
+ <div id="tricks"><button id="reply">Talk back</button><button id="ink">Steal words</button><button id="buddy">Balloon</button></div>
+ <div id="reticle"></div><div id="echo"></div>
+ <button id="use" hidden></button>
+ <div id="words" role="status"></div>
+ <div id="tips"></div>
+ <div id="pad"><div></div></div><button id="turn">Turn</button>
+ <div id="risk"></div>
+</section>
+<section id="paper" hidden><div class="tag">Floor plan</div><canvas id="plan" width="360" height="400"></canvas><div id="key"></div></section>
+<div id="reel" role="status" hidden></div><div id="win" role="status" hidden></div><div id="black"></div>
+<div id="modal" hidden><article role="dialog" aria-modal="true" aria-labelledby="heading" id="panel"></article></div>
+</body>
+</html>
