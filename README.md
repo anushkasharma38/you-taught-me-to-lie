@@ -8,9 +8,11 @@ A first-person 3D narrative puzzle / horror-comedy browser game by **Anushka Sha
 
 ## ▶ Play the game
 
-**[Open / play You Taught Me to Lie](https://you-taught-me-to-lie.kindheartedapple256.chatgpt.site)**
+**[Open / play You Taught Me to Lie](https://anushkasharma38.github.io/you-taught-me-to-lie/)**
 
-No download, no sign-in — it opens and plays in your browser. Progress saves in your browser, so **Continue** picks up where you left off.
+This is the permanent GitHub link — it stays active as long as this repo exists. No download, no sign-in — it opens and plays in your browser. Progress saves in your browser, so **Continue** picks up where you left off.
+
+Alternate link (original ChatGPT version): https://you-taught-me-to-lie.kindheartedapple256.chatgpt.site
 
 ## About
 
@@ -31,6 +33,6 @@ Knock on paintings, climb through them, match seals in a moving library, collect
 
 ## Links
 
-- 🎮 Play: https://you-taught-me-to-lie.kindheartedapple256.chatgpt.site
+- 🎮 Play (permanent): https://anushkasharma38.github.io/you-taught-me-to-lie/
+- 🎮 Play (original ChatGPT version): https://you-taught-me-to-lie.kindheartedapple256.chatgpt.site
 - 👩‍💻 GitHub: https://github.com/anushkasharma38
-
