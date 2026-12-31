@@ -8,7 +8,7 @@
 
 > **Your sister vanished in this house. Tonight, something knocked back.**
 
-[![Play Now](https://img.shields.io/badge/▶_PLAY_THE_GAME-Free_in_your_browser-8b0000?style=for-the-badge)](https://anushkasharma38.github.io/you-taught-me-to-lie/)
+[![Play Now](https://img.shields.io/badge/▶_PLAY_THE_GAME-Free_in_your_browser-8b0000?style=for-the-badge)](https://you-taught-me-to-lie.vercel.app/)
 
 **No download · No sign-in · Works on desktop & mobile**
 
@@ -37,7 +37,9 @@ Knock on paintings. Climb through them. Match seals in a moving library. Collect
 
 ## ▶️ Play
 
-### 👉 **[anushkasharma38.github.io/you-taught-me-to-lie](https://anushkasharma38.github.io/you-taught-me-to-lie/)**
+### 👉 **[you-taught-me-to-lie.vercel.app](https://you-taught-me-to-lie.vercel.app/)**
+
+Mirror (permanent backup): [anushkasharma38.github.io/you-taught-me-to-lie](https://anushkasharma38.github.io/you-taught-me-to-lie/)
 
 Click **Enter the house**… if you dare. 👁️
 
